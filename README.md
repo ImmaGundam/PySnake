@@ -1,2 +1,13 @@
 # PySnake
-A snake game made in Python using Pygame
+A simple snake game made in Python using Pygame
+
+## To play
+Windows - Run .exe (Compiled with pyinstaller)
+Python - will need pygame
+- pip install pygame
+
+![pysnake2](https://github.com/user-attachments/assets/99b92158-77b7-453e-ba24-893b9f68c2c4)
+
+![pysnake1](https://github.com/user-attachments/assets/089254b2-3b90-4b2f-a0c6-64a9008cc742)
+
+![pysnake3](https://github.com/user-attachments/assets/925d7c30-71fb-4903-937f-c54e7a48b57c)
